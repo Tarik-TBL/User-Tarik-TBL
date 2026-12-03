@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tarik-tbl" alt="tarik-tbl" /></a> </p>
 
-- 👨‍💻 All of my projects are available at [www.twch-bhai.com](www.twch-bhai.com)
+- 👨‍💻 All of my projects are available at [](www.tech-bhai.com)
 
 - 📫 How to reach me **sales@tech-bhai.com**
 
